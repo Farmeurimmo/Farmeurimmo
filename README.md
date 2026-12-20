@@ -32,85 +32,28 @@ Full time Arch user.
 
 (Depuis que j'utilise wakatime)
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C392%20hrs%2020%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-20%20hrs%2015%20mins-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.60%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.45%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 245.7 kB Used in GitHub's Storage 
+> 📦 246.5 kB Used in GitHub's Storage 
  > 
-> 🏆 3,168 Contributions in the Year 2026
+> 🏆 3,793 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 51 Public Repositories 
+> 📜 52 Public Repositories 
  > 
-> 🔑 55 Private Repositories 
+> 🔑 58 Private Repositories 
  > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                9471 commits        █████████░░░░░░░░░░░░░░░░   34.01 % 
-🌆 Daytime                14234 commits       █████████████░░░░░░░░░░░░   51.12 % 
-🌃 Evening                3677 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
-🌙 Night                  463 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
-```
-📅 **I'm Most Productive on Wednesday** 
-
-```text
-Monday                   4055 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
-Tuesday                  3903 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
-Wednesday                7532 commits        ███████░░░░░░░░░░░░░░░░░░   27.05 % 
-Thursday                 4241 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.23 % 
-Friday                   4647 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.69 % 
-Saturday                 1600 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
-Sunday                   1867 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Europe/Paris
-
-💬 Programming Languages: 
-YAML                     3 hrs 4 mins        ████████░░░░░░░░░░░░░░░░░   30.68 % 
-Python                   1 hr 55 mins        █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
-JavaScript               1 hr 37 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
-JSON                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.49 % 
-Java                     32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
-
-🔥 Editors: 
-IntelliJ IDEA            8 hrs 18 mins       █████████████████████░░░░   82.91 % 
-PyCharm                  1 hr 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.09 % 
-
-🐱‍💻 Projects: 
-3DOKR-TP                 7 hrs 10 mins       ██████████████████░░░░░░░   71.65 % 
-3AINT-Project            1 hr 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.09 % 
-portfolio-v6             1 hr 7 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-💻 Operating System: 
-Linux                    10 hrs 1 min        █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
 **I Mostly Code in Java** 
 
 ```text
-Python                   18 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
-JavaScript               11 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
-Vue                      7 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.51 % 
-C#                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
-Zig                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+Java                     55 repos            ██████████░░░░░░░░░░░░░░░   41.98 % 
+Python                   20 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.27 % 
+JavaScript               11 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
+Vue                      7 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
+C#                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
 ```
 
 
@@ -120,5 +63,5 @@ Zig                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Farmeurimmo/Farmeurimmo/main/assets/bar_graph.png)
 
 
- Last Updated on 01/11/2026 12:59:39 UTC
+ Last Updated on 20/12/2026 12:11:10 UTC
 <!--END_SECTION:waka-->
