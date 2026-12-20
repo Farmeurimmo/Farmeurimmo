@@ -21,4 +21,4 @@ jobs:
           SHOW_LANGUAGE: True
           SHOW_OS: True
           SHOW_AI_CODE_TIME: False
-          IGNORED_REPOS: ${{ env.IGNORED_REPOS }}
+          IGNORED_REPOS: ${{ vars.IGNORED_REPOS }}
