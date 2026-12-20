@@ -34,13 +34,13 @@ Full time Arch user.
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-3%2C498%20hrs%208%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.45%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.76%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 246.5 kB Used in GitHub's Storage 
  > 
-> 🏆 3,794 Contributions in the Year 2026
+> 🏆 3,796 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -51,21 +51,21 @@ Full time Arch user.
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                9562 commits        █████████░░░░░░░░░░░░░░░░   34.06 % 
-🌆 Daytime                14342 commits       █████████████░░░░░░░░░░░░   51.08 % 
-🌃 Evening                3710 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
-🌙 Night                  463 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.65 % 
+🌞 Morning                3252 commits        ███████░░░░░░░░░░░░░░░░░░   26.20 % 
+🌆 Daytime                5511 commits        ███████████░░░░░░░░░░░░░░   44.40 % 
+🌃 Evening                3638 commits        ███████░░░░░░░░░░░░░░░░░░   29.31 % 
+🌙 Night                  12 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   4055 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
-Tuesday                  4011 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
-Wednesday                7263 commits        ██████░░░░░░░░░░░░░░░░░░░   25.87 % 
-Thursday                 4394 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
-Friday                   4842 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
-Saturday                 1610 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
-Sunday                   1902 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
+Monday                   1555 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
+Tuesday                  1757 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
+Wednesday                2298 commits        █████░░░░░░░░░░░░░░░░░░░░   18.51 % 
+Thursday                 1863 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
+Friday                   1825 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.70 % 
+Saturday                 1408 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.34 % 
+Sunday                   1707 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
 ```
 
 
@@ -103,10 +103,10 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Java** 
 
 ```text
-Java                     55 repos            ██████████░░░░░░░░░░░░░░░   41.98 % 
+Java                     54 repos            ██████████░░░░░░░░░░░░░░░   41.22 % 
 Python                   20 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.27 % 
 JavaScript               11 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
-Vue                      7 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
+Vue                      6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
 C#                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
 ```
 
@@ -117,5 +117,5 @@ C#                       1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Farmeurimmo/Farmeurimmo/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 12:37:38 UTC
+ Last Updated on 20/12/2026 14:25:50 UTC
 <!--END_SECTION:waka-->
