@@ -34,8 +34,6 @@ Full time Arch user.
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-3%2C498%20hrs%208%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-20%20hrs%2030%20mins-blue?style=flat)
-
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.45%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
@@ -54,7 +52,7 @@ Full time Arch user.
 
 ```text
 🌞 Morning                9562 commits        █████████░░░░░░░░░░░░░░░░   34.06 % 
-🌆 Daytime                14341 commits       █████████████░░░░░░░░░░░░   51.08 % 
+🌆 Daytime                14342 commits       █████████████░░░░░░░░░░░░   51.08 % 
 🌃 Evening                3710 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
 🌙 Night                  463 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.65 % 
 ```
@@ -67,7 +65,7 @@ Wednesday                7263 commits        ██████░░░░░�
 Thursday                 4394 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
 Friday                   4842 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
 Saturday                 1610 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
-Sunday                   1901 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
+Sunday                   1902 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
 ```
 
 
@@ -119,5 +117,5 @@ C#                       1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Farmeurimmo/Farmeurimmo/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 12:25:26 UTC
+ Last Updated on 20/12/2026 12:37:38 UTC
 <!--END_SECTION:waka-->
