@@ -32,7 +32,7 @@ Full time Arch user.
 
 (Depuis que j'utilise wakatime)
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C499%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C503%20hrs%2017%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.76%20million%20lines%20of%20code-blue?style=flat)
 
@@ -40,7 +40,7 @@ Full time Arch user.
 
 > 📦 246.6 kB Used in GitHub's Storage 
  > 
-> 🏆 3,841 Contributions in the Year 2026
+> 🏆 3,868 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -75,23 +75,25 @@ Sunday                   1707 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Java                     11 hrs 41 mins      ███████████████░░░░░░░░░░   58.39 % 
-Vue                      1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
-YAML                     1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.79 % 
-JavaScript               1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
-JSON                     1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
+Java                     10 hrs 15 mins      █████████████░░░░░░░░░░░░   50.94 % 
+Vue                      3 hrs               ████░░░░░░░░░░░░░░░░░░░░░   14.95 % 
+YAML                     1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.64 % 
+JavaScript               1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.33 % 
+JSON                     1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
 
 🔥 Editors: 
-IntelliJ IDEA            20 hrs 2 mins       █████████████████████████   100.00 % 
+IntelliJ IDEA            19 hrs 54 mins      █████████████████████████   98.91 % 
+PyCharm                  13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
 
 🐱‍💻 Projects: 
-FullSpin                 13 hrs 10 mins      ████████████████░░░░░░░░░   65.73 % 
-Qadoc-Frontend           4 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   24.81 % 
-Supchess                 1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.94 % 
-Qadow-Infra              30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
+FullSpin                 11 hrs 32 mins      ██████████████░░░░░░░░░░░   57.32 % 
+Qadoc-Frontend           6 hrs 34 mins       ████████░░░░░░░░░░░░░░░░░   32.68 % 
+Supchess                 1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.91 % 
+Qadow-Infra              24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
+HomeWatcher              13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
 
 💻 Operating System: 
-Linux                    20 hrs 2 mins       █████████████████████████   100.00 % 
+Linux                    20 hrs 7 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -117,5 +119,5 @@ C#                       1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Farmeurimmo/Farmeurimmo/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 13:46:27 UTC
+ Last Updated on 23/12/2026 13:24:17 UTC
 <!--END_SECTION:waka-->
