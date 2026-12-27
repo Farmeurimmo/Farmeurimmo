@@ -34,7 +34,7 @@ Full time Arch user.
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-3%2C511%20hrs%2052%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.89%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.90%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -51,21 +51,21 @@ Full time Arch user.
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                3328 commits        ███████░░░░░░░░░░░░░░░░░░   26.22 % 
-🌆 Daytime                5583 commits        ███████████░░░░░░░░░░░░░░   43.98 % 
-🌃 Evening                3770 commits        ███████░░░░░░░░░░░░░░░░░░   29.70 % 
+🌞 Morning                3354 commits        ███████░░░░░░░░░░░░░░░░░░   26.36 % 
+🌆 Daytime                5589 commits        ███████████░░░░░░░░░░░░░░   43.92 % 
+🌃 Evening                3770 commits        ███████░░░░░░░░░░░░░░░░░░   29.63 % 
 🌙 Night                  12 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1570 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
-Tuesday                  1773 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
-Wednesday                2349 commits        █████░░░░░░░░░░░░░░░░░░░░   18.51 % 
-Thursday                 1918 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.11 % 
-Friday                   1871 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
-Saturday                 1443 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.37 % 
-Sunday                   1769 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
+Monday                   1570 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
+Tuesday                  1773 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
+Wednesday                2349 commits        █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
+Thursday                 1918 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
+Friday                   1871 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.70 % 
+Saturday                 1453 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.42 % 
+Sunday                   1791 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
 ```
 
 
@@ -75,34 +75,34 @@ Sunday                   1769 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Europe/Paris
 
 💬 Programming Languages: 
-Java                     8 hrs 38 mins       ████████████░░░░░░░░░░░░░   46.80 % 
-Vue                      3 hrs 54 mins       █████░░░░░░░░░░░░░░░░░░░░   21.23 % 
-YAML                     1 hr 30 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 % 
-JavaScript               1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 % 
-JSON                     55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
+Java                     5 hrs 26 mins       ██████████░░░░░░░░░░░░░░░   39.53 % 
+Vue                      3 hrs 22 mins       ██████░░░░░░░░░░░░░░░░░░░   24.61 % 
+JavaScript               1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
+YAML                     1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
+JSON                     54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
 
 🔥 Editors: 
-IntelliJ IDEA            17 hrs 44 mins      ████████████████████████░   96.12 % 
-PyCharm                  40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
-Copilot CLI              2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+IntelliJ IDEA            13 hrs 1 min        ████████████████████████░   94.80 % 
+PyCharm                  40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
+Copilot CLI              2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
 
 🐱‍💻 Projects: 
-FullSpin                 9 hrs 48 mins       █████████████░░░░░░░░░░░░   53.14 % 
-Qadoc-Frontend           6 hrs 17 mins       █████████░░░░░░░░░░░░░░░░   34.10 % 
-Supchess                 1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
-HomeWatcher              40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
-Qadow-Infra              17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
+FullSpin                 6 hrs 3 mins        ███████████░░░░░░░░░░░░░░   44.06 % 
+Qadoc-Frontend           5 hrs 20 mins       ██████████░░░░░░░░░░░░░░░   38.82 % 
+Supchess                 1 hr 23 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
+HomeWatcher              40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
+Qadow-Infra              17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 % 
 
 💻 Operating System: 
-Linux                    18 hrs 27 mins      █████████████████████████   100.00 % 
+Linux                    13 hrs 44 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 mins (0.21%)
+⏱ AI Coding Time: 2 mins (0.28%)
 
-✍️ 0 lines written by AI, 2,734 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 2,078 lines written by hand (0.0% AI-written)
 
 🔤 230,648 Input Tokens, 1,209 Output Tokens
 
@@ -136,5 +136,5 @@ C#                       1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Farmeurimmo/Farmeurimmo/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 12:43:20 UTC
+ Last Updated on 27/12/2026 12:55:05 UTC
 <!--END_SECTION:waka-->
